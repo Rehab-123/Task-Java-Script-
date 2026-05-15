@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Color Palette Generator</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background: #111827;
+            text-align: center;
+            color: white;
+        }
+
+        h1{
+            margin-top: 30px;
+        }
+
+        #palette{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .colorBox{
+            width: 150px;
+            height: 150px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+            padding-bottom: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            color: black;
+            transition: 0.3s;
+        }
+
+        .colorBox:hover{
+            transform: scale(1.05);
+        }
+
+        button{
+            margin-top: 30px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background: #3b82f6;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Color Palette Generator</h1>
+
+    <button onclick="generatePalette()">
+        Generate Colors
+    </button>
+
+    <div id="palette"></div>
+
+    <div>
+       <a href="index.html" class="back-btn">← Back To Main</a>
+        </div>
+
+    <script src="project1.js"></script>
+
+</body>
+</html>

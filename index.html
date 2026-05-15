@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Projects</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background: linear-gradient(to right,#ffd6e7,#d6e8ff);
+    text-align:center;
+    margin-top:100px;
+}
+
+h1{
+    color:#444;
+    margin-bottom:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.project{
+    width:220px;
+    padding:30px;
+    border-radius:15px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 5px 15px gray;
+    transition:0.5s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.p1{
+    background:#ff6b81;
+}
+
+.p2{
+    background:#6c5ce7;
+}
+
+.p3{
+    background:#00b894;
+}
+h2{
+    font-size: 50px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>My JavaScript Projects</h1>
+
+<div class="container">
+
+<div class="project p1"
+onclick="location.href='project1.html'">
+
+<h2>🎨</h2>
+<p>Color Palette</p>
+
+</div>
+
+<div class="project p2"
+onclick="location.href='project2.html'">
+
+<h2>⚠️</h2>
+<p>Modal Popup</p>
+
+</div>
+
+<div class="project p3"
+onclick="location.href='project3.html'">
+
+<h2>📝</h2>
+<p>To Do List</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

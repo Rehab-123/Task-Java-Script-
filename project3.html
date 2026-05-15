@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    flex: 1;
+    margin-bottom: 20px;
+}
+.main-footer {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    opacity: 0.9;
+    padding: 20px;
+    width: 100%;
+}
+
+.main-footer strong {
+    color: #ffe600;
+}
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}       .input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.input-group button,
+.generate-btn {
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border: none;    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.input-group button:hover,
+.generate-btn:hover {
+    background: #764ba2;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f5f5f5;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+#taskList li button {
+    padding: 5px 10px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+        
+    <div class="container">
+        <h1>📝 To-Do List</h1>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="أدخل مهمة جديدة...">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+        <a href="index.html" class="back-btn">← Back To Main</a>
+    </div>
+
+    <script src="project3.js"></script>
+
+</body>
+</html>

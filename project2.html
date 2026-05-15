@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Modal Popup</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f0f0f0;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        #openModal{
+            padding: 12px 25px;
+            border: none;
+            background-color: royalblue;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        
+        #overlay{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+
+            display: none;
+
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+        #modal{
+            background-color: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+
+            opacity: 0;
+            transform: scale(0.8);
+            transition: 0.3s;
+        }
+
+        #modal.show{
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        #closeModal{
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            border: none;
+            background: none;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .buttons{
+            margin-top: 20px;
+        }
+
+        .confirm{
+            background-color: royalblue;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cancel{
+            background-color: lightgray;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <button id="openModal">Open Modal</button>
+
+    <div id="overlay">
+
+        <div id="modal">
+
+            <button id="closeModal">×</button>
+
+            <h2>Modal Title</h2>
+
+            <p>
+                This is the modal content.
+            </p>
+
+            <div class="buttons">
+                <button class="confirm">Confirm</button>
+                <button class="cancel">Cancel</button>
+            </div>
+
+        </div>
+
+    </div>
+
+        <div>
+       <a href="index.html" class="back-btn">← Back To Main</a>
+        </div>
+        
+
+<script src="project2.js"></script>
+
+</body>
+</html>
